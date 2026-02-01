@@ -304,7 +304,6 @@ export default function Day3ChocolateDay() {
                             alt="Cozy moments"
                             fill
                             sizes="(max-width: 768px) 100vw, 50vw"
-                            sizes="(max-width: 768px) 100vw, 50vw"
                             className="object-cover"
                         />
                     </div>
@@ -316,7 +315,6 @@ export default function Day3ChocolateDay() {
                             src="/assets/images/52AB3333-C133-4044-B42F-2529B4C9ECEC.JPG"
                             alt="Sweet treats"
                             fill
-                            sizes="(max-width: 768px) 100vw, 50vw"
                             sizes="(max-width: 768px) 100vw, 50vw"
                             className="object-cover"
                         />

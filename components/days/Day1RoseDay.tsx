@@ -220,7 +220,6 @@ export default function Day1RoseDay() {
                             src="/assets/images/01153615-8224-43C8-A621-86C1C42BAC67.JPG"
                             alt="Memory 1"
                             fill
-                            sizes="(max-width: 768px) 100vw, 50vw"
                             sizes="(max-width: 768px) 100vw, 33vw"
                             className="object-cover"
                         />
@@ -233,7 +232,6 @@ export default function Day1RoseDay() {
                             src="/assets/images/0B6F13C6-5328-41F1-A86A-8B7A6D51EAAB.JPG"
                             alt="Memory 2"
                             fill
-                            sizes="(max-width: 768px) 100vw, 50vw"
                             sizes="(max-width: 768px) 100vw, 33vw"
                             className="object-cover"
                         />
@@ -246,7 +244,6 @@ export default function Day1RoseDay() {
                             src="/assets/images/188F26FD-7DFF-49D6-B9B2-7A733FB425DE.JPG"
                             alt="Memory 3"
                             fill
-                            sizes="(max-width: 768px) 100vw, 50vw"
                             sizes="(max-width: 768px) 100vw, 33vw"
                             className="object-cover"
                         />
