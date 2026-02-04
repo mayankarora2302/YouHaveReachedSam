@@ -42,21 +42,9 @@ function FlipPhone() {
     const [letterText, setLetterText] = useState('');
     const [isTyping, setIsTyping] = useState(false);
 
-    const fullLetter = `My dearest love,
+    const fullLetter = `Heyy baby gurll, Happy valentine's day and....I don't really know what to write in this letter bcs I don't really believe that we need a valentines day, bcs everyday is a valentine's with you but we DO have valentine's day and I believe that we should celebrate love to the best of our abilities, I found these ppl on insta who started a buisness of making custom websites for people who want to celebrate with their partner but the goddamn distance cut their legs out, so don't think that this website is my masterpiece, now coming to the real thing....Happy Valentine's day sona, I love you soo soo muchh this is our first valentine's day together and I don't really know why we never did it last year but I really wish we could be together, I wanted to use this opportunity as a way of telling you how much you mean to me, you've changed the soul of my being, you .ake me feel like the poem and not the post, you make me feel like I would do anything for the world, and you knowww....for a person like me-yk therapist person-I always thought that I could navigate my own feelings but turns out I couldn't but you could....thank you and I just want you to know that no matter what, I want you to be my valentine forever and everr, and maybe not in the near future but I also wanna celebrate a valentine's day together, I also wanna go out on one of those adventures and give you better gifts in person and sweep you off your feet. Thank you sona, for everything you've done for me and a happy valentine's day, I hope we get to celebrate all of them together, I love you so much💝💖
 
-Through all the petals that fall, the doodles on yearbook pages, 
-the perfect blends we've shared, the comfort we've stitched together,
-the promises we've made, the static we've overcome, and the memories 
-we've captured...
-
-I want you to know that every single moment has led us here.
-
-You are my connection. My signal in the noise. My home.
-
-I love you more than words can say, but I'll keep trying anyway.
-
-Forever yours,
-[Your Name]`;
+By Prewitt Arya`;
 
     const answerCall = () => {
         setCallState('ringing');

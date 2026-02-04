@@ -263,6 +263,27 @@ export default function Day5PromiseDay() {
                 description="The Beatles"
             />
 
+            {/* Promise Day Message */}
+            <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2 }}
+                className="glass-card p-8 max-w-2xl mx-auto bg-gradient-to-br from-purple-50 to-pink-100 border-2 border-purple-300"
+            >
+                <div className="text-center mb-4">
+                    <span className="text-6xl">🌟</span>
+                </div>
+                <div className="font-handwritten text-lg text-slate-800 leading-relaxed space-y-3">
+                    <p>Hayy baby gurll,</p>
+                    <p>Happy promise day, and for oncee I can actually celebrate the promises I wanna make and also</p>
+                    <p>I wanna promis you that no matter what I'll always stay and bevery leave</p>
+                    <p>I promise to always get you what you need</p>
+                    <p>I promise to be the best version of myself for you and I promise to keep you happy.</p>
+                    <p className="text-purple-600 font-bold">I love youu</p>
+                    <p>Byeee 🌟♥️</p>
+                </div>
+            </motion.div>
+
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}

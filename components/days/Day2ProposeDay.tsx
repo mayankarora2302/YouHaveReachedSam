@@ -195,6 +195,22 @@ export default function Day2ProposeDay() {
                 description="Unplugged"
             />
 
+            {/* Propose Day Message */}
+            <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2 }}
+                className="glass-card p-8 max-w-2xl mx-auto bg-gradient-to-br from-blush-50 to-pink-100 border-2 border-blush-300"
+            >
+                <div className="text-center mb-4">
+                    <span className="text-6xl">💝</span>
+                </div>
+                <div className="font-handwritten text-lg text-slate-800 leading-relaxed space-y-3">
+                    <p>Heyy baby gurll, Will you be my valentine? Because I'd love to share all of my days with youuu foreverrr and if your answer is no, by chance, remember that I know where you love ok?</p>
+                    <p>That's it, Byeee I love youu🎁💝</p>
+                </div>
+            </motion.div>
+
             {/* Photo Display */}
             <motion.div
                 initial={{ opacity: 0, y: 20 }}

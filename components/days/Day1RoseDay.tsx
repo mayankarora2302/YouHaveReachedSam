@@ -208,6 +208,24 @@ export default function Day1RoseDay() {
                 description="Drake Cover"
             />
 
+            {/* Rose Day Message */}
+            <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2 }}
+                className="glass-card p-8 max-w-2xl mx-auto bg-gradient-to-br from-pink-50 to-rose-100 border-2 border-pink-300"
+            >
+                <div className="text-center mb-4">
+                    <span className="text-6xl">🌹</span>
+                </div>
+                <div className="font-handwritten text-lg text-slate-800 leading-relaxed space-y-3">
+                    <p>Heyy bbg, Happy Rose dayy</p>
+                    <p>Nothing special todayy js a digital rose cuz you can't be here for the rose🙄</p>
+                    <p>But whatever</p>
+                    <p className="text-pink-600 font-bold text-xl">I love youu 💖</p>
+                </div>
+            </motion.div>
+
             {/* Photo Display */}
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -273,8 +291,19 @@ export default function Day1RoseDay() {
                 className="glass-card p-6 text-center max-w-2xl mx-auto"
             >
                 <p className="font-typewriter text-gray-700 leading-relaxed">
-                    Watch the cherry blossoms fall, just like the day we first met.
-                    Each petal carries a memory, floating gently through time.
+                    Meet me at midnight
+                    When the stars share their plight
+                    When the moon, falls in love with the seas
+                    And when the soul loses it sight
+                    Meet me at sunset
+                    When the sunflower, looks upon the daystar
+                    When the fairy meets the fae
+                    When the Heavens flame, yearns for the past day
+                    Meet me at dawn
+                    Where the moon goes for a rest
+                    Where the sun shines above our heads
+                    Meet me in your heart, where my love is unforgettable
+
                 </p>
             </motion.div>
 

@@ -254,6 +254,21 @@ export default function Day6HugDay() {
                 description="Drake Cover"
             />
 
+            {/* Hug Day Message */}
+            <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2 }}
+                className="glass-card p-8 max-w-2xl mx-auto bg-gradient-to-br from-orange-50 to-pink-100 border-2 border-orange-300"
+            >
+                <div className="text-center mb-4">
+                    <span className="text-6xl">🫂</span>
+                </div>
+                <div className="font-handwritten text-lg text-slate-800 leading-relaxed space-y-3">
+                    <p>Heyy, Happy hug day? Sounds weird and tbh a little creepy but Happy hug dayy and I wish I could actually you hug you but since you don't care enough to teleport here, I'll have to do with online😓 Happy hug dayy🫂💝 I love youu</p>
+                </div>
+            </motion.div>
+
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}

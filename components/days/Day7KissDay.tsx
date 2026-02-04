@@ -212,6 +212,23 @@ export default function Day7KissDay() {
                 description="Unplugged"
             />
 
+            {/* Kiss Day Message */}
+            <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2 }}
+                className="glass-card p-8 max-w-2xl mx-auto bg-gradient-to-br from-pink-100 to-red-100 border-2 border-pink-400"
+            >
+                <div className="text-center mb-4">
+                    <span className="text-6xl">💋</span>
+                </div>
+                <div className="font-handwritten text-lg text-slate-800 leading-relaxed space-y-3">
+                    <p>Happy Kiss Dayy!!</p>
+                    <p>Well, google says that today is the day we kiss and commit todayy, basically, the day when shit gets real, and with us? Shit got real aeons agoo so it's basically a free kiss pass!!, I wonder if mukhu would allow that? But whatever, js feel the kisses I'm throwing out rn😘</p>
+                    <p>Byee byeeee I love youu</p>
+                </div>
+            </motion.div>
+
             {/* Intro */}
             <motion.div
                 initial={{ opacity: 0, y: 20 }}

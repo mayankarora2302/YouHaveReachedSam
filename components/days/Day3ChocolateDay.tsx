@@ -292,6 +292,22 @@ export default function Day3ChocolateDay() {
                 description="Anuv Jain"
             />
 
+            {/* Chocolate Day Message */}
+            <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2 }}
+                className="glass-card p-8 max-w-2xl mx-auto bg-gradient-to-br from-amber-50 to-orange-100 border-2 border-amber-400"
+            >
+                <div className="text-center mb-4">
+                    <span className="text-6xl">🍫</span>
+                </div>
+                <div className="font-handwritten text-lg text-slate-800 leading-relaxed space-y-3">
+                    <p>Happy chocolate dayy shonaa, let's just say that we can count chocolate day as I alreadyy gave you sooo manyyy chocolates, you don't even know how much I wanted to eat them up 👀</p>
+                    <p>That's it for todayy, Byee, I love youu🌟🍫</p>
+                </div>
+            </motion.div>
+
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
