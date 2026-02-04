@@ -80,7 +80,13 @@ export function isDayUnlocked(dayNumber: number): boolean {
     if (!dayInfo) return false;
 
     const now = new Date();
-    return now >= dayInfo.unlockDate;
+    now.setHours(0, 0, 0, 0);
+
+    // Normalize unlock date to midnight for accurate comparison
+    const normalizedUnlockDate = new Date(dayInfo.unlockDate);
+    normalizedUnlockDate.setHours(0, 0, 0, 0);
+
+    return now >= normalizedUnlockDate;
 }
 
 /**
@@ -90,7 +96,13 @@ export function getUnlockedDays(): DayInfo[] {
     if (DEBUG_MODE) return VALENTINE_DAYS;
 
     const now = new Date();
-    return VALENTINE_DAYS.filter(day => now >= day.unlockDate);
+    now.setHours(0, 0, 0, 0);
+
+    return VALENTINE_DAYS.filter(day => {
+        const normalizedUnlockDate = new Date(day.unlockDate);
+        normalizedUnlockDate.setHours(0, 0, 0, 0);
+        return now >= normalizedUnlockDate;
+    });
 }
 
 /**
@@ -111,7 +123,13 @@ export function getNextLockedDay(): DayInfo | null {
     if (DEBUG_MODE) return null;
 
     const now = new Date();
-    const locked = VALENTINE_DAYS.filter(day => now < day.unlockDate);
+    now.setHours(0, 0, 0, 0);
+
+    const locked = VALENTINE_DAYS.filter(day => {
+        const normalizedUnlockDate = new Date(day.unlockDate);
+        normalizedUnlockDate.setHours(0, 0, 0, 0);
+        return now < normalizedUnlockDate;
+    });
     return locked.length > 0 ? locked[0] : null;
 }
 
