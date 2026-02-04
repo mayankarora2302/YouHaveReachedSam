@@ -68,7 +68,7 @@ export const VALENTINE_DAYS: DayInfo[] = [
 ];
 
 // Debug mode - set to true to bypass date restrictions for development
-export const DEBUG_MODE = true; // Toggle this for testing
+export const DEBUG_MODE = false; // Set to false for production - episodes unlock on Valentine's Week dates
 
 /**
  * Checks if a specific day is unlocked based on the current date
